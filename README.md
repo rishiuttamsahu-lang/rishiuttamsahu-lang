@@ -154,7 +154,7 @@ Creative Problem Solving
 ### 📚 BNN CS Study Hub
 
 <a href="https://fycs-study-hub.vercel.app/">
-  <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=1200&auto=format&fit=crop&q=85" width="100%" alt="BNN CS Study Hub"/>
+  <img src="https://github.com/rishiuttamsahu-lang/FYCS-Study-Hub/blob/main/public/og-bnn-cs-study-hub.jpg?raw=true" width="100%" alt="BNN CS Study Hub"/>
 </a>
 
 A modern, mobile-first centralized study platform for CS students.
