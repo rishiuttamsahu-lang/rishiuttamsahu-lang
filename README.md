@@ -1,130 +1,240 @@
 <div align="center">
 
-<img src="assets/hero.svg" width="100%" alt="Rishi Sahu — independent builder" />
+<img src="./assets/profile-header.svg" width="100%" alt="Rishi Sahu — software with a reason to exist" />
 
-<a href="https://rishi-sahu.vercel.app">PORTFOLIO ↗</a> &nbsp;·&nbsp;
-<a href="https://github.com/rishiuttamsahu-lang">GITHUB ↗</a> &nbsp;·&nbsp;
-<a href="https://www.linkedin.com/in/rishi84/">LINKEDIN ↗</a> &nbsp;·&nbsp;
-<a href="mailto:rishiuttamsahu@gmail.com">EMAIL ↗</a>
+<a href="https://rishi-sahu.vercel.app">PORTFOLIO</a>
+&nbsp; / &nbsp;
+<a href="https://github.com/rishiuttamsahu-lang">GITHUB</a>
+&nbsp; / &nbsp;
+<a href="https://www.linkedin.com/in/rishi84/">LINKEDIN</a>
+&nbsp; / &nbsp;
+<a href="mailto:rishiuttamsahu@gmail.com">EMAIL</a>
 
 </div>
 
----
+## 00 / The person behind the builds
 
-### 01 / A little about what I do
+I'm **Rishi Sahu** — a SYCS Computer Science student and independent builder from Bhiwandi, Maharashtra.
 
-I'm a Computer Science student from Maharashtra, India. I like taking everyday problems and turning them into clean, useful software — especially **web apps, student tools, AI-assisted workflows and small utilities**.
+I build practical web products, browser tools, AI-assisted desktop workflows and software for real communities. My favourite projects usually start with a small frustration: a scattered study resource, a repetitive PC task, a file workflow that takes too many steps, or a community process that still runs on paper.
 
-Most of my learning happens by building: make a version, use it, find what feels wrong, then improve it. AI is part of my toolkit, but the product decisions and problem-solving still matter most.
+I use AI to explore and move faster, but the product still has to work: the flows need to make sense, edge cases need attention, and the finished tool needs to be useful.
 
-### 02 / The way I work
+<p align="center">
+  <img src="./assets/build-loop.svg" width="100%" alt="Build loop: notice, prototype, test, ship" />
+</p>
 
-<div align="center">
-<img src="assets/build-loop.svg" width="100%" alt="Research, design, build, test and ship — repeat" />
-</div>
-
-### 03 / Selected work
+## 01 / Flagship work
 
 <table>
 <tr>
 <td width="50%" valign="top">
+
+<img src="./assets/study-hub.svg" width="100%" alt="Animated BNN CS Study Hub project panel" />
 
 **BNN CS Study Hub**
 
-<a href="https://fycs-study-hub.vercel.app/"><img src="bnn-cs-study-hub.png" width="100%" alt="BNN CS Study Hub app preview" /></a>
+A semester-wise academic workspace for Computer Science students — notes, practicals, assignments, search, Google sign-in, admin uploads and AI-assisted study workflows.
 
-A central study space for computer science students, with semester-wise material, notes and an admin workflow.
+<img src="./assets/bnn-study-hub-preview.jpg" width="100%" alt="BNN CS Study Hub running on mobile and desktop" />
 
-`React` `Firebase` `Tailwind CSS`
+`React` `Firebase / Firestore` `Vercel` `Tailwind`
 
-[Live site ↗](https://fycs-study-hub.vercel.app/) · [Source ↗](https://github.com/rishiuttamsahu-lang/FYCS-Study-Hub)
+[Open the live Study Hub](https://fycs-study-hub.vercel.app/)
 
-</td>
-<td width="50%" valign="top">
-
-**JARVIS — Personal AI Assistant**
-
-<a href="https://github.com/rishiuttamsahu-lang/Jarvis"><img src="assets/jarvis-panel.svg" width="100%" alt="JARVIS animated assistant console" /></a>
-
-A PC assistant project focused on voice interaction, browser workflows and practical desktop automation.
-
-`Python` `Gemini Live` `Automation`
-
-[Repository ↗](https://github.com/rishiuttamsahu-lang/Jarvis)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**ChromaGrab**
-
-<a href="https://chroma-grab.vercel.app"><img src="assets/chromagrab-panel.svg" width="100%" alt="ChromaGrab animated color extraction interface" /></a>
-
-A browser-based color picker for extracting and working with colors from images and screen content.
-
-`Next.js` `Tailwind CSS` `Browser APIs`
-
-[Live site ↗](https://chroma-grab.vercel.app) · [Source ↗](https://github.com/rishiuttamsahu-lang/color-picker)
+Repository: `FYCS-Study-Hub`
 
 </td>
 <td width="50%" valign="top">
 
-**More experiments**
+<img src="./assets/jarvis.svg" width="100%" alt="Animated JARVIS assistant project panel" />
 
-I also build smaller utilities, interface experiments and automation ideas. Some are polished, some are still learning projects — all of them teach me something.
+**J.A.R.V.I.S. — Desktop AI Assistant**
 
-[Browse all repositories ↗](https://github.com/rishiuttamsahu-lang?tab=repositories)
+A personal desktop agent connecting voice interaction with PC control, browser automation, file understanding, reminders and task-oriented workflows. Built as a local-first R&D system rather than a hosted demo.
+
+`Python` `TypeScript / React` `Gemini` `Playwright` `Desktop APIs`
+
+Repository: `Jarvis`
 
 </td>
 </tr>
 </table>
 
-### 04 / Tools I reach for
+## 02 / Tools & experiments
 
 <table>
 <tr>
-<td valign="top" width="50%">
+<td width="50%" valign="top">
 
-**Web & interface**
+<img src="./assets/chromagrab.svg" width="100%" alt="Animated ChromaGrab color sampling panel" />
 
-`HTML` `CSS` `JavaScript` `React` `Next.js` `Tailwind CSS` `Figma`
+**ChromaGrab**
+
+A browser-based colour extraction tool. Sample pixels from an image or use the native screen eyedropper where supported, then copy HEX, RGBA, HSL, HSB, CMYK, CSS and Tailwind values.
+
+`Next.js` `React` `TypeScript` `Canvas` `Zustand`
+
+[Open ChromaGrab](https://chroma-grab.vercel.app/)
+
+Repository: `color-picker`
 
 </td>
-<td valign="top" width="50%">
+<td width="50%" valign="top">
 
-**Build & ship**
+<img src="./assets/compact-files.svg" width="100%" alt="Animated Compact Files document processing panel" />
 
-`Firebase` `Python` `Node.js` `Git` `GitHub` `Vercel`
+**Compact Files — Online Tools**
+
+A growing browser toolkit for PDF and image workflows: image-to-PDF, merge and split PDF, compression, conversion, OCR, crop, resize, QR generation, background removal and more.
+
+`Next.js` `React` `TypeScript` `PDF.js` `Tesseract.js` `Canvas`
+
+Repository: `compact-files`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<img src="./assets/dualvision.svg" width="100%" alt="Animated DualVision dual deck media mixer panel" />
+
+**DualVision Studio**
+
+A dual-deck media workspace for comparing YouTube and local videos, synchronising playback, swapping decks, managing queues and blending audio with a tactile crossfader.
+
+`React` `TypeScript` `Vite` `Zustand` `YouTube IFrame API`
+
+Repository: `yt-dj-mix`
+
+</td>
+<td width="50%" valign="top">
+
+<img src="./assets/telegram-materials.svg" width="100%" alt="Animated Telegram materials delivery workflow" />
+
+**Telegram Materials Bot**
+
+A companion to the Study Hub that automates student material delivery through Telegram, with Google Drive and Firestore integrations.
+
+`Node.js` `Telegraf` `Google Drive API` `Firebase Admin`
+
+Repository: `telegram-materials-bot`
 
 </td>
 </tr>
 </table>
 
-### 05 / Contribution trail
+## 03 / Community systems
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<img src="./assets/siyaram-finance.svg" width="100%" alt="Animated Siyaram Finance Telegram to Firestore ledger architecture" />
+
+**Siyaram Finance**
+
+A season-aware digital ledger for a community festival, pairing a mobile-first Next.js dashboard with a Telegram collection bot on Cloudflare Workers and a Firestore data layer.
+
+`Next.js` `React` `Firestore` `Cloudflare Workers`
+
+[Open the finance portal](https://siyaram-finance.vercel.app/) · [Public architecture showcase](https://github.com/rishiuttamsahu-lang/Siyaram-Finance-Showcase)
+
+Repositories: `Siyaram-Finance` · `siyaram-mandal-bot-cloudflare`
+
+</td>
+<td width="50%" valign="top">
+
+<img src="./assets/mandal-portal.svg" width="100%" alt="Animated Siyaram Mitra Mandal community portal panel" />
+
+**Siyaram Mitra Mandal**
+
+A public community portal for festival updates, contributions, event information and a photo gallery — built to make local coordination easier to access on mobile.
+
+`Next.js` `React` `Firebase` `Vercel`
+
+[Open the Mandal portal](https://siyaram-mitra-mandal.vercel.app/)
+
+Repository: `siyaram-mitra-mandal`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<img src="./assets/siyaram-invitation.svg" width="100%" alt="Animated Siyaram festival invitation panel" />
+
+**Siyaram Invitation**
+
+A festival invitation microsite with a crafted visual identity, floral details, image galleries and a responsive long-form experience.
+
+`HTML` `CSS` `JavaScript`
+
+[Open the invitation site](https://siyaram-invitation.vercel.app/)
+
+Repository: `siyaram-invitation`
+
+</td>
+<td width="50%" valign="top">
+
+**Rishi Sahu — Portfolio**
+
+My personal portfolio: an editorial, motion-led space for selected case studies, experiments and the systems behind them.
+
+`React` `Vite` `GSAP` `Lenis` `TypeScript`
+
+[Visit the portfolio](https://rishi-sahu.vercel.app/)
+
+Repository: `Rishi_Portfolio`
+
+</td>
+</tr>
+</table>
+
+## 04 / Repository map
+
+The repository exports supplied with this profile cover **11 codebases**. Related repositories are grouped above by the product they power, rather than being presented as eleven unrelated cards.
+
+| Repository | Part of |
+|---|---|
+| `FYCS-Study-Hub` | BNN CS Study Hub |
+| `telegram-materials-bot` | Study Hub material delivery |
+| `Jarvis` | J.A.R.V.I.S. desktop agent |
+| `color-picker` | ChromaGrab |
+| `compact-files` | Compact Files / Online Tools |
+| `yt-dj-mix` | DualVision Studio |
+| `Siyaram-Finance` | Siyaram Finance |
+| `siyaram-mandal-bot-cloudflare` | Siyaram Finance collection pipeline |
+| `siyaram-mitra-mandal` | Mandal community portal |
+| `siyaram-invitation` | Festival invitation |
+| `Rishi_Portfolio` | Personal portfolio |
+
+Some implementation repositories are private or research-oriented. Their project names and roles are documented here; public live previews and the public Siyaram architecture showcase are linked where available.
+
+## 05 / Tools I reach for
+
+**Frontend** — React, Next.js, Vite, TypeScript, JavaScript, Tailwind CSS
+
+**Backend & data** — Node.js, Python, Firebase / Firestore, Cloudflare Workers
+
+**Product engineering** — browser APIs, Canvas, PDF tooling, Google APIs, Playwright, REST APIs
+
+**Motion & design** — GSAP, Lenis, Motion, Figma
+
+I care more about choosing the right tool for the workflow than collecting badges for a stack.
+
+## 06 / Find me
 
 <div align="center">
 
-<p><sub>A small replay of the work that makes it onto GitHub.</sub></p>
+<a href="https://rishi-sahu.vercel.app">Portfolio</a>
+&nbsp; · &nbsp;
+<a href="https://github.com/rishiuttamsahu-lang">GitHub</a>
+&nbsp; · &nbsp;
+<a href="https://www.linkedin.com/in/rishi84/">LinkedIn</a>
+&nbsp; · &nbsp;
+<a href="mailto:rishiuttamsahu@gmail.com">Email</a>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rishiuttamsahu-lang/rishiuttamsahu-lang/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rishiuttamsahu-lang/rishiuttamsahu-lang/output/github-contribution-grid-snake.svg" />
-  <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/rishiuttamsahu-lang/rishiuttamsahu-lang/output/github-contribution-grid-snake.svg" width="100%" />
-</picture>
-
-</div>
-
-### 06 / Find me elsewhere
-
-<div align="center">
-
-[Portfolio](https://rishi-sahu.vercel.app) &nbsp;·&nbsp;
-[GitHub](https://github.com/rishiuttamsahu-lang) &nbsp;·&nbsp;
-[LinkedIn](https://www.linkedin.com/in/rishi84/) &nbsp;·&nbsp;
-[Instagram](https://www.instagram.com/itz_rishi_8468/) &nbsp;·&nbsp;
-[Email](mailto:rishiuttamsahu@gmail.com)
-
-<img src="assets/footer.svg" width="100%" alt="The next build starts with a question" />
+<img src="./assets/footer.svg" width="100%" alt="Useful over loud. Keep learning, keep shipping." />
 
 </div>

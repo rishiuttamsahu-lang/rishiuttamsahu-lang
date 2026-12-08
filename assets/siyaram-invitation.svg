@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="250" viewBox="0 0 960 250" role="img" aria-labelledby="title desc">
+<title id="title">siyaram-invitation</title>
+<desc id="desc">Original animated project illustration. Uses native SVG animation with no JavaScript or external image dependencies.</desc>
+
+<rect width="960" height="250" rx="18" fill="#201713"/>
+<rect x="1" y="1" width="958" height="248" rx="17" fill="none" stroke="#79503A"/>
+<text x="40" y="54" fill="#E8BB88" font-family="monospace" font-size="11">08 / FESTIVE WEB EXPERIENCE</text>
+<text x="40" y="112" fill="#FFF0D9" font-family="Georgia,serif" font-size="35" font-weight="700">Siyaram Invitation</text>
+<text x="42" y="145" fill="#D2AE8B" font-family="Arial" font-size="14">A digital invitation made for gathering together.</text>
+<text x="42" y="190" fill="#B98C68" font-family="monospace" font-size="11">EDITORIAL TYPE  /  FLORAL ART  /  PHOTO GALLERY</text>
+<g transform="translate(738 125)">
+ <circle r="77" fill="none" stroke="#9A6540" stroke-width="1.2"/>
+ <circle r="61" fill="none" stroke="#DBA66B" stroke-width="1" stroke-dasharray="2 7">
+  <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="44s" repeatCount="indefinite"/>
+ </circle>
+ <g fill="#CB8751" stroke="#E5B47F" stroke-width="1">
+  <ellipse cy="-30" rx="13" ry="31"/>
+  <ellipse cy="-30" rx="13" ry="31" transform="rotate(36)"/>
+  <ellipse cy="-30" rx="13" ry="31" transform="rotate(72)"/>
+  <ellipse cy="-30" rx="13" ry="31" transform="rotate(108)"/>
+  <ellipse cy="-30" rx="13" ry="31" transform="rotate(144)"/>
+  <ellipse cy="-30" rx="13" ry="31" transform="rotate(180)"/>
+  <ellipse cy="-30" rx="13" ry="31" transform="rotate(216)"/>
+  <ellipse cy="-30" rx="13" ry="31" transform="rotate(252)"/>
+  <ellipse cy="-30" rx="13" ry="31" transform="rotate(288)"/>
+  <ellipse cy="-30" rx="13" ry="31" transform="rotate(324)"/>
+ </g>
+ <circle r="21" fill="#E4B474"/>
+ <circle r="8" fill="#633B2A"/>
+ <circle r="91" fill="none" stroke="#E5B47F" opacity=".45">
+  <animate attributeName="r" values="88;96;88" dur="6s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values=".12;.55;.12" dur="6s" repeatCount="indefinite"/>
+ </circle>
+</g>
+<circle cx="620" cy="46" r="3" fill="#F1CB8E"><animate attributeName="cy" values="46;200;46" dur="9s" repeatCount="indefinite"/></circle>
+<circle cx="856" cy="43" r="2.5" fill="#F1CB8E"><animate attributeName="cy" values="43;195;43" dur="7s" repeatCount="indefinite"/></circle>
+<circle cx="873" cy="199" r="2.5" fill="#F1CB8E"><animate attributeName="cy" values="199;40;199" dur="10s" repeatCount="indefinite"/></circle>
+
+</svg>

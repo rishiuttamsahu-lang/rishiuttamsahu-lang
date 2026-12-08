@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="250" viewBox="0 0 960 250" role="img" aria-labelledby="title desc">
+<title id="title">chromagrab</title>
+<desc id="desc">Original animated project illustration. Uses native SVG animation with no JavaScript or external image dependencies.</desc>
+
+<rect width="960" height="250" rx="18" fill="#111522"/>
+<rect x="1" y="1" width="958" height="248" rx="17" fill="none" stroke="#38435B"/>
+<text x="38" y="53" fill="#9AABC6" font-family="monospace" font-size="11">03 / COLOUR INTELLIGENCE</text>
+<text x="38" y="112" fill="#F2F4FC" font-family="Arial" font-size="34" font-weight="700">ChromaGrab</text>
+<text x="40" y="143" fill="#A4AEC4" font-family="Arial" font-size="14">Point at a pixel. Get every format.</text>
+<text x="40" y="190" fill="#8D9BB9" font-family="monospace" font-size="11">HEX · RGBA · HSL · HSB · CMYK</text>
+<rect x="520" y="34" width="382" height="182" rx="12" fill="#1B2437" stroke="#44516E"/>
+<g>
+ <rect x="542" y="55" width="45" height="45" rx="5" fill="#F18B70"/>
+ <rect x="593" y="55" width="45" height="45" rx="5" fill="#F2C96C"/>
+ <rect x="644" y="55" width="45" height="45" rx="5" fill="#8FC9A5"/>
+ <rect x="695" y="55" width="45" height="45" rx="5" fill="#65A9C9"/>
+ <rect x="746" y="55" width="45" height="45" rx="5" fill="#8477D8"/>
+ <rect x="797" y="55" width="45" height="45" rx="5" fill="#D69BCB"/>
+</g>
+<path d="M542 119H875" stroke="#34415C" stroke-width="1"/>
+<rect x="542" y="134" width="41" height="41" rx="7" fill="#8477D8"/>
+<text x="596" y="150" fill="#EDF0F9" font-family="monospace" font-size="12">#8477D8</text>
+<text x="596" y="169" fill="#8997B5" font-family="monospace" font-size="10">rgb(132, 119, 216)</text>
+<circle cx="672" cy="154" r="29" fill="none" stroke="#B5ABFF" stroke-width="2"/>
+<circle cx="672" cy="154" r="4" fill="#F9F8FF">
+ <animate attributeName="r" values="3;6;3" dur="1.7s" repeatCount="indefinite"/>
+</circle>
+<path d="M694 177L717 198" stroke="#B5ABFF" stroke-width="5" stroke-linecap="round"/>
+<path d="M520 206H902" stroke="#313D57" stroke-width="3" stroke-linecap="round"/>
+<path d="M520 206H520" stroke="#B5ABFF" stroke-width="3" stroke-linecap="round">
+ <animate attributeName="d" values="M520 206H520;M520 206H902;M520 206H520" dur="6s" repeatCount="indefinite"/>
+</path>
+<circle cx="672" cy="154" r="37" fill="none" stroke="#B5ABFF" stroke-width="1" opacity=".5">
+ <animate attributeName="r" values="34;43;34" dur="3s" repeatCount="indefinite"/>
+ <animate attributeName="opacity" values=".1;.65;.1" dur="3s" repeatCount="indefinite"/>
+</circle>
+
+</svg>

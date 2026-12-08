@@ -1,17 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="210" viewBox="0 0 1100 210" role="img" aria-labelledby="title desc">
-<title id="title">The build loop</title><desc id="desc">A connected sequence of research, design, build, test and ship, with an animated signal moving through the stages.</desc>
-<rect width="1100" height="210" rx="16" fill="#10171b" stroke="#2b3a40"/>
-<text x="34" y="36" font-family="monospace" font-size="11" fill="#8ca0a4" letter-spacing="2">THE BUILD LOOP / NO SHORTCUTS</text>
-<text x="1065" y="36" text-anchor="end" font-family="monospace" font-size="10" fill="#d8ff58">REPEAT AS NEEDED ↻</text>
-<path d="M132 105H968" stroke="#35464b" stroke-width="3" stroke-linecap="round"/>
-<path d="M132 105H968" stroke="#d8ff58" stroke-width="2" stroke-dasharray="22 820" stroke-linecap="round"><animate attributeName="stroke-dashoffset" values="0;-842" dur="5s" repeatCount="indefinite"/></path>
-<g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
- <g><circle cx="132" cy="105" r="22" fill="#18252a" stroke="#d8ff58" stroke-width="2"/><circle cx="132" cy="105" r="5" fill="#d8ff58"><animate attributeName="r" values="4;8;4" dur="3s" repeatCount="indefinite"/></circle><text x="132" y="154" font-size="14" font-weight="700" fill="#edf2ed">RESEARCH</text><text x="132" y="174" font-size="10" fill="#819398">understand it</text></g>
- <g><circle cx="341" cy="105" r="22" fill="#18252a" stroke="#476068" stroke-width="2"/><path d="M331 105h20m-10 -10v20" stroke="#6dd6c5" stroke-width="2"/><text x="341" y="154" font-size="14" font-weight="700" fill="#edf2ed">DESIGN</text><text x="341" y="174" font-size="10" fill="#819398">shape the flow</text></g>
- <g><circle cx="550" cy="105" r="22" fill="#18252a" stroke="#476068" stroke-width="2"/><path d="M541 99h18v12h-18zM545 95h10" fill="none" stroke="#6dd6c5" stroke-width="2"/><text x="550" y="154" font-size="14" font-weight="700" fill="#edf2ed">BUILD</text><text x="550" y="174" font-size="10" fill="#819398">make it work</text></g>
- <g><circle cx="759" cy="105" r="22" fill="#18252a" stroke="#476068" stroke-width="2"/><path d="m750 105 6 6 12 -14" fill="none" stroke="#6dd6c5" stroke-width="2.5"/><text x="759" y="154" font-size="14" font-weight="700" fill="#edf2ed">TEST</text><text x="759" y="174" font-size="10" fill="#819398">break &amp; refine</text></g>
- <g><circle cx="968" cy="105" r="22" fill="#18252a" stroke="#d8ff58" stroke-width="2"/><path d="M960 110l8 -11 8 11" fill="none" stroke="#d8ff58" stroke-width="2.5"/><text x="968" y="154" font-size="14" font-weight="700" fill="#edf2ed">SHIP</text><text x="968" y="174" font-size="10" fill="#819398">put it to use</text></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-labelledby="title desc">
+<title id="title">build-loop</title>
+<desc id="desc">Original animated project illustration. Uses native SVG animation with no JavaScript or external image dependencies.</desc>
+
+<rect width="1200" height="150" rx="18" fill="#0A101D"/>
+<rect x="1" y="1" width="1198" height="148" rx="17" fill="none" stroke="#293751"/>
+<text x="35" y="37" fill="#8A9AB7" font-family="monospace" font-size="11">THE BUILD LOOP</text>
+<g font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="700">
+ <text x="60" y="94" fill="#E9EDF8">NOTICE</text>
+ <text x="338" y="94" fill="#E9EDF8">PROTOTYPE</text>
+ <text x="650" y="94" fill="#E9EDF8">TEST</text>
+ <text x="918" y="94" fill="#E9EDF8">SHIP</text>
 </g>
-<circle r="6" fill="#d8ff58" stroke="#10171b" stroke-width="3"><animateMotion dur="5s" repeatCount="indefinite" path="M132 105H968"/></circle>
-<circle r="3" fill="#6dd6c5"><animateMotion dur="5s" begin=".55s" repeatCount="indefinite" path="M132 105H968"/></circle>
+<g fill="none" stroke="#33435F" stroke-width="3" stroke-linecap="round">
+ <path d="M151 87H307M448 87H612M693 87H875"/>
+</g>
+<path d="M151 87H307M448 87H612M693 87H875" fill="none" stroke="#8F8AFF" stroke-width="3" stroke-linecap="round" stroke-dasharray="12 180">
+ <animate attributeName="stroke-dashoffset" values="0;-180" dur="5s" repeatCount="indefinite"/>
+</path>
+<g>
+ <circle cx="130" cy="87" r="8" fill="#AFA3FF"/>
+ <circle cx="422" cy="87" r="8" fill="#AFA3FF"/>
+ <circle cx="673" cy="87" r="8" fill="#AFA3FF"/>
+ <circle cx="900" cy="87" r="8" fill="#8DD9B8"/>
+ <circle cx="130" cy="87" r="15" fill="none" stroke="#AFA3FF" opacity=".55">
+  <animate attributeName="r" values="10;22;10" dur="3s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values=".4;0;.4" dur="3s" repeatCount="indefinite"/>
+ </circle>
+</g>
+<text x="60" y="122" fill="#8695B1" font-family="monospace" font-size="10">REAL PROBLEM</text>
+<text x="338" y="122" fill="#8695B1" font-family="monospace" font-size="10">SMALL FIRST VERSION</text>
+<text x="650" y="122" fill="#8695B1" font-family="monospace" font-size="10">EDGE CASES MATTER</text>
+<text x="918" y="122" fill="#8695B1" font-family="monospace" font-size="10">ITERATE IN PUBLIC</text>
+
 </svg>
