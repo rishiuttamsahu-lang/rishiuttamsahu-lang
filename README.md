@@ -58,7 +58,18 @@ I don't see AI as a replacement for learning—I use it as a **development multi
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,firebase,python,git,github,vercel,figma&perline=12" alt="Technology icons"/>
+<img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML"/>
+<img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript"/>
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=white" alt="React"/>
+<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js"/>
+<img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"/>
+<img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=white" alt="Firebase"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel"/>
+<img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma"/>
 
 </div>
 
@@ -117,19 +128,31 @@ Creative Problem Solving
 
 ### Frontend & UI
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,figma&perline=7" alt="Frontend stack"/>
+<img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML"/>
+<img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript"/>
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=white" alt="React"/>
+<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js"/>
+<img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"/>
+<img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma"/>
 
 <br/><br/>
 
 ### Backend, Cloud & Development
 
-<img src="https://skillicons.dev/icons?i=nodejs,firebase,python,vercel,git,github&perline=6" alt="Backend stack"/>
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+<img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=white" alt="Firebase"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 
 <br/><br/>
 
 ### AI & Creative Tools
 
-<img src="https://skillicons.dev/icons?i=python,github&perline=2" alt="AI tools"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 
 <br/>
 
@@ -268,11 +291,13 @@ I continuously prototype small ideas, UI experiments, automations, AI workflows,
 
 ## 📊 GitHub Pulse
 
+<!-- GitHub README supports animated GIF/SVG assets, not CSS/JS animation. This profile uses live animated SVGs and typing effects. -->
+
 <div align="center">
 
 <img src="https://github-readme-stats.vercel.app/api?username=rishiuttamsahu-lang&show_icons=true&hide_border=true&rank_icon=github&bg_color=00000000&title_color=3874FF&icon_color=5996FF&text_color=334155&cache_seconds=1800" height="180" alt="GitHub stats"/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=rishiuttamsahu-lang&hide_border=true&background=00000000&ring=1B4EF5&fire=F4CEFF&currStreakLabel=3874FF&sideLabels=334155&dates=64748B&sideNums=0F172A&currStreakNum=0F172A&date_format=M%20j%5B%2C%20Y%5D" height="180" alt="GitHub streak"/>
+<img src="https://streak-stats.demolab.com?user=rishiuttamsahu-lang&hide_border=true&background=00000000&ring=1B4EF5&fire=F4CEFF&currStreakLabel=3874FF&sideLabels=334155&dates=64748B&sideNums=0F172A&currStreakNum=0F172A&date_format=M%20j%5B%2C%20Y%5D" height="180" alt="GitHub streak"/>
 
 <br/><br/>
 
