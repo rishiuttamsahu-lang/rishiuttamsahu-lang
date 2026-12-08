@@ -1,0 +1,9 @@
+RISHI SAHU — GITHUB PROFILE README (MOTION EDITION)
+
+Replace the contents of your profile repository with:
+- README.md
+- assets/
+- ANIMATION-SETUP.md
+
+The README maps 11 repository exports supplied in the accompanying archive.
+It uses repository-local animated SVG panels, not external icon/typing-image CDNs.

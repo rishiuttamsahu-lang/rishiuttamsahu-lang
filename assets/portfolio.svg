@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="250" viewBox="0 0 960 250" role="img" aria-labelledby="t d">
+<title id="t">Rishi Sahu Portfolio</title><desc id="d">Animated preview of a personal portfolio site.</desc>
+<rect width="960" height="250" rx="18" fill="#0D1422"/><rect x="1" y="1" width="958" height="248" rx="17" fill="none" stroke="#34415B"/>
+<text x="42" y="48" fill="#A7B1C8" font-family="monospace" font-size="12" letter-spacing="2">PERSONAL SITE</text>
+<text x="40" y="125" fill="#F4F6FC" font-family="Arial,Helvetica,sans-serif" font-size="43" font-weight="700">Portfolio</text>
+<text x="43" y="158" fill="#A3ACC2" font-family="Arial,Helvetica,sans-serif" font-size="16">Selected work, ideas &amp; experiments.</text>
+<rect x="43" y="188" width="130" height="3" rx="2" fill="#27344C"/><rect x="43" y="188" width="2" height="3" rx="2" fill="#A8A2FF"><animate attributeName="width" values="2;130;2" dur="6s" repeatCount="indefinite"/></rect>
+<rect x="595" y="34" width="320" height="180" rx="12" fill="#111D30" stroke="#394865"/>
+<rect x="615" y="53" width="280" height="10" rx="5" fill="#263752"/>
+<rect x="615" y="83" width="116" height="108" rx="8" fill="#182740"/><rect x="744" y="83" width="151" height="48" rx="8" fill="#182740"/><rect x="744" y="143" width="151" height="48" rx="8" fill="#182740"/>
+<circle cx="673" cy="137" r="21" fill="#5E64A8" opacity=".7"><animate attributeName="r" values="18;23;18" dur="4s" repeatCount="indefinite"/></circle>
+<path d="M754 106H865M754 166H844" stroke="#8795B2" stroke-width="4" stroke-linecap="round" opacity=".55"/>
+<circle cx="879" cy="106" r="4" fill="#78D7B9"><animate attributeName="opacity" values=".35;1;.35" dur="1.8s" repeatCount="indefinite"/></circle>
+</svg>
