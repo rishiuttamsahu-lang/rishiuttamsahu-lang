@@ -34,6 +34,20 @@
 <div align="center">
 <img src="./assets/footer.svg" width="100%" alt="" />
 
+<img src="./assets/toolkit.svg" width="100%" alt="Tools and technologies" />
+
+<img src="./assets/build-loop.svg" width="100%" alt="Learn, make, improve" />
+
+### GitHub activity
+
+<img src="https://raw.githubusercontent.com/rishiuttamsahu-lang/rishiuttamsahu-lang/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake animation" />
+
+<a href="https://rishi-sahu.vercel.app"><img src="./assets/contact-footer.svg" width="100%" alt="Let's build something useful" /></a>
+
+<a href="https://github.com/rishiuttamsahu-lang">GitHub</a> &nbsp;·&nbsp;
+<a href="https://www.linkedin.com/in/rishi84/">LinkedIn</a> &nbsp;·&nbsp;
+<a href="https://rishi-sahu.vercel.app">Portfolio</a>
+
 <details>
 <summary>All repositories · 11</summary>
 

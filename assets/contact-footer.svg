@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170" role="img" aria-labelledby="t d">
+<title id="t">Get in touch</title><desc id="d">A minimal animated contact footer.</desc>
+<defs><linearGradient id="line" x1="0" x2="1"><stop stop-color="#8F8BFF"/><stop offset="1" stop-color="#72D8C0"/></linearGradient><radialGradient id="glow"><stop stop-color="#7E80FF" stop-opacity=".2"/><stop offset="1" stop-color="#7E80FF" stop-opacity="0"/></radialGradient></defs>
+<rect x="1" y="1" width="1198" height="168" rx="18" fill="#090E18" stroke="#263149"/>
+<circle cx="1000" cy="80" r="150" fill="url(#glow)"/>
+<text x="38" y="48" fill="#A7B1C8" font-family="Arial,Helvetica,sans-serif" font-size="12" letter-spacing="3">HAVE A GOOD IDEA?</text>
+<text x="36" y="96" fill="#F4F6FC" font-family="Arial,Helvetica,sans-serif" font-size="34" font-weight="700">Let's build something useful.</text>
+<text x="39" y="128" fill="#9DA8C0" font-family="Arial,Helvetica,sans-serif" font-size="14">Portfolio  ·  GitHub  ·  LinkedIn</text>
+<g transform="translate(1085 83)"><circle r="39" fill="#121B2C" stroke="#4C5680"/><circle r="25" fill="none" stroke="#384966" stroke-dasharray="3 7"/><path d="M-9 0H10M2 -8L10 0L2 8" fill="none" stroke="#A8A2FF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="0" cy="-54" r="4" fill="#78D7B9"><animateTransform attributeName="transform" type="rotate" values="0;360" dur="8s" repeatCount="indefinite"/></circle></g>
+<path d="M38 148H1162" stroke="#243149"/><path d="M38 148H38" stroke="url(#line)" stroke-width="2"><animate attributeName="d" values="M38 148H38;M38 148H1162;M38 148H38" dur="9s" repeatCount="indefinite"/></path>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="190" viewBox="0 0 1200 190" role="img" aria-labelledby="t d">
+<title id="t">Toolbox</title><desc id="d">A compact animated strip showing the tools used across Rishi's projects.</desc>
+<defs>
+ <linearGradient id="beam" x1="0" x2="1"><stop stop-color="#9B91FF"/><stop offset="1" stop-color="#78D7B9"/></linearGradient>
+ <linearGradient id="sweep" x1="0" x2="1"><stop stop-color="#9B91FF" stop-opacity="0"/><stop offset=".5" stop-color="#9B91FF" stop-opacity=".18"/><stop offset="1" stop-color="#78D7B9" stop-opacity="0"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="1198" height="188" rx="18" fill="#0B111E" stroke="#263149"/>
+<text x="34" y="39" fill="#A7B1C8" font-family="Arial,Helvetica,sans-serif" font-size="12" letter-spacing="3">THE TOOLBOX</text>
+<text x="1164" y="39" fill="#697791" font-family="monospace" font-size="10" text-anchor="end">TOOLS I REACH FOR</text>
+<path d="M34 53H1166" stroke="#202D45"/>
+<rect x="30" y="63" width="1140" height="91" rx="12" fill="#101A2A"/>
+<rect x="30" y="63" width="1140" height="91" rx="12" fill="url(#sweep)"><animate attributeName="x" values="-1050;1150;-1050" dur="10s" repeatCount="indefinite"/></rect>
+<g font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="600" text-anchor="middle">
+ <g transform="translate(106 108)"><rect x="-53" y="-25" width="106" height="50" rx="10" fill="#17253A" stroke="#344562"/><text y="6" fill="#F0D76A">JavaScript</text><circle cx="-39" cy="-12" r="3" fill="#F0D76A"/></g>
+ <g transform="translate(242 108)"><rect x="-51" y="-25" width="102" height="50" rx="10" fill="#17253A" stroke="#344562"/><text y="6" fill="#82C9F4">React</text><circle cx="-37" cy="-12" r="3" fill="#82C9F4"/></g>
+ <g transform="translate(378 108)"><rect x="-54" y="-25" width="108" height="50" rx="10" fill="#17253A" stroke="#344562"/><text y="6" fill="#F4F6FC">Next.js</text><circle cx="-40" cy="-12" r="3" fill="#F4F6FC"/></g>
+ <g transform="translate(514 108)"><rect x="-55" y="-25" width="110" height="50" rx="10" fill="#17253A" stroke="#344562"/><text y="6" fill="#F4C66C">Firebase</text><circle cx="-41" cy="-12" r="3" fill="#F4C66C"/></g>
+ <g transform="translate(650 108)"><rect x="-52" y="-25" width="104" height="50" rx="10" fill="#17253A" stroke="#344562"/><text y="6" fill="#8EC7A4">Python</text><circle cx="-38" cy="-12" r="3" fill="#8EC7A4"/></g>
+ <g transform="translate(786 108)"><rect x="-56" y="-25" width="112" height="50" rx="10" fill="#17253A" stroke="#344562"/><text y="6" fill="#F1A66F">Cloudflare</text><circle cx="-42" cy="-12" r="3" fill="#F1A66F"/></g>
+ <g transform="translate(922 108)"><rect x="-48" y="-25" width="96" height="50" rx="10" fill="#17253A" stroke="#344562"/><text y="6" fill="#F0F2F8">Git</text><circle cx="-34" cy="-12" r="3" fill="#F0F2F8"/></g>
+ <g transform="translate(1058 108)"><rect x="-52" y="-25" width="104" height="50" rx="10" fill="#17253A" stroke="#344562"/><text y="6" fill="#F0F2F8">Vercel</text><circle cx="-38" cy="-12" r="3" fill="#F0F2F8"/></g>
+</g>
+<path d="M34 169H1166" stroke="#202D45"/><path d="M34 169H34" stroke="url(#beam)" stroke-width="2"><animate attributeName="d" values="M34 169H34;M34 169H1166;M34 169H34" dur="12s" repeatCount="indefinite"/></path>
+</svg>

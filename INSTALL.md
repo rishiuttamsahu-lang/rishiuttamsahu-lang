@@ -1,9 +1,9 @@
 # Install
 
 1. Extract the ZIP.
-2. Copy `README.md` and the complete `assets/` folder into the root of your GitHub profile repository.
-3. Commit and push to the default branch.
+2. Copy `README.md`, `assets/`, and `.github/workflows/snake.yml` into the root of your GitHub profile repository.
+3. In GitHub, open **Settings → Actions → General → Workflow permissions** and allow read/write permissions if the workflow is not already allowed to publish.
+4. Open **Actions → Generate contribution snake → Run workflow** once. It will also refresh automatically every 12 hours.
+5. Commit and push the files to the `main` branch.
 
-The README is intentionally visual-first: project names and short descriptions are built into their animated SVG panels. The full repository list is tucked into a collapsed section so it does not crowd the page.
-
-All animations are embedded in local SVG files using native SVG animation. No external icon, typing, or stock-image services are required.
+The README keeps the original minimal header and project gallery, then adds a compact animated toolbox, a learn/make/improve loop, the live contribution snake, and a contact footer. SVG artwork is local; the contribution snake is generated into the `output` branch by GitHub Actions.
