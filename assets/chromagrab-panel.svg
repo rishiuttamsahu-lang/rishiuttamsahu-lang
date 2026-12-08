@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="280" viewBox="0 0 700 280" role="img" aria-labelledby="title desc">
+<title id="title">ChromaGrab project artwork</title><desc id="desc">A color extraction interface with a scanning beam and a shifting selected color sample.</desc>
+<rect width="700" height="280" rx="16" fill="#101419" stroke="#354249"/>
+<rect x="1" y="1" width="698" height="38" rx="15" fill="#1a2228"/><path d="M1 38H699" stroke="#354249"/>
+<circle cx="22" cy="20" r="4" fill="#f07e68"/><circle cx="38" cy="20" r="4" fill="#e7bd64"/><circle cx="54" cy="20" r="4" fill="#d8ff58"/>
+<text x="76" y="24" font-family="monospace" font-size="12" fill="#aebdc0">CHROMAGRAB / COLOR EXTRACTOR</text>
+<rect x="30" y="62" width="398" height="184" rx="10" fill="#1b2b33"/>
+<rect x="42" y="74" width="374" height="160" rx="7" fill="#23343c"/>
+<circle cx="121" cy="139" r="53" fill="#ed8f73"/><circle cx="235" cy="126" r="47" fill="#d8ff58"/><circle cx="332" cy="169" r="57" fill="#6dd6c5"/>
+<path d="M42 154H416" stroke="#eff5ed" stroke-width="1.5" opacity=".35"><animate attributeName="d" values="M42 100H416;M42 210H416;M42 100H416" dur="4s" repeatCount="indefinite"/></path>
+<rect x="42" y="74" width="374" height="160" rx="7" fill="none" stroke="#e9f1ea" stroke-width="1" opacity=".45"/>
+<g>
+ <rect x="465" y="66" width="205" height="180" rx="10" fill="#172127" stroke="#354249"/>
+ <text x="485" y="92" font-family="monospace" font-size="10" fill="#8ea1a5">SELECTED PIXEL</text>
+ <rect x="485" y="106" width="165" height="48" rx="6" fill="#ed8f73"><animate attributeName="fill" values="#ed8f73;#d8ff58;#6dd6c5;#ed8f73" dur="8s" repeatCount="indefinite"/></rect>
+ <text x="485" y="180" font-family="monospace" font-size="10" fill="#8ea1a5">HEX</text>
+ <text x="650" y="180" text-anchor="end" font-family="monospace" font-size="13" fill="#edf2ed">#ED8F73</text>
+ <text x="485" y="207" font-family="monospace" font-size="10" fill="#8ea1a5">FORMAT</text>
+ <text x="650" y="207" text-anchor="end" font-family="monospace" font-size="11" fill="#6dd6c5">HEX / RGB / HSL</text>
+ <circle cx="642" cy="88" r="3" fill="#d8ff58"><animate attributeName="opacity" values="1;.1;1" dur="1.5s" repeatCount="indefinite"/></circle>
+</g>
+<rect x="42" y="74" width="2" height="160" fill="#ffffff" opacity=".7"><animate attributeName="x" values="42;414;42" dur="6s" repeatCount="indefinite"/></rect>
+</svg>

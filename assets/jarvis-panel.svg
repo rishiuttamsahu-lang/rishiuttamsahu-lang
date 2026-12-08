@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="280" viewBox="0 0 700 280" role="img" aria-labelledby="title desc">
+<title id="title">JARVIS project artwork</title><desc id="desc">A local AI assistant terminal with pulsing listening state and an animated voice waveform.</desc>
+<rect width="700" height="280" rx="16" fill="#0b1014" stroke="#314249"/>
+<rect x="1" y="1" width="698" height="38" rx="15" fill="#172229"/><path d="M1 38H699" stroke="#314249"/>
+<circle cx="22" cy="20" r="4" fill="#f07e68"/><circle cx="38" cy="20" r="4" fill="#e7bd64"/><circle cx="54" cy="20" r="4" fill="#d8ff58"/>
+<text x="76" y="24" font-family="monospace" font-size="12" fill="#a9b9bc">JARVIS / LOCAL WORKSPACE</text>
+<text x="670" y="24" text-anchor="end" font-family="monospace" font-size="10" fill="#d8ff58">VOICE LINK READY</text>
+<circle cx="112" cy="143" r="61" fill="#13232a" stroke="#3a575e" stroke-width="2"/>
+<circle cx="112" cy="143" r="48" fill="none" stroke="#d8ff58" stroke-width="1.6" stroke-dasharray="5 8"><animateTransform attributeName="transform" type="rotate" from="0 112 143" to="360 112 143" dur="18s" repeatCount="indefinite"/></circle>
+<circle cx="112" cy="143" r="27" fill="#d8ff58" opacity=".1"><animate attributeName="r" values="25;34;25" dur="2.8s" repeatCount="indefinite"/><animate attributeName="opacity" values=".18;.04;.18" dur="2.8s" repeatCount="indefinite"/></circle>
+<path d="M96 143h32M112 127v32" stroke="#d8ff58" stroke-width="2" stroke-linecap="round"/>
+<text x="112" y="225" text-anchor="middle" font-family="monospace" font-size="10" fill="#93a6aa">ASSISTANT CORE</text>
+<g font-family="monospace">
+ <text x="220" y="83" font-size="12" fill="#6dd6c5">$ jarvis --listen</text>
+ <text x="220" y="112" font-size="13" fill="#d9e3df">Ready for a command</text>
+ <rect x="220" y="129" width="420" height="1" fill="#2d4148"/>
+ <text x="220" y="157" font-size="10" fill="#819398">INPUT SIGNAL</text>
+ <text x="640" y="157" text-anchor="end" font-size="10" fill="#d8ff58">LIVE</text>
+</g>
+<g fill="#6dd6c5">
+ <rect x="220" y="179" width="5" height="16" rx="2"><animate attributeName="height" values="8;26;8" dur=".7s" repeatCount="indefinite"/><animate attributeName="y" values="183;174;183" dur=".7s" repeatCount="indefinite"/></rect>
+ <rect x="235" y="179" width="5" height="16" rx="2"><animate attributeName="height" values="18;32;18" dur=".95s" repeatCount="indefinite"/><animate attributeName="y" values="178;171;178" dur=".95s" repeatCount="indefinite"/></rect>
+ <rect x="250" y="179" width="5" height="16" rx="2"><animate attributeName="height" values="12;28;12" dur=".8s" repeatCount="indefinite"/><animate attributeName="y" values="181;173;181" dur=".8s" repeatCount="indefinite"/></rect>
+ <rect x="265" y="179" width="5" height="16" rx="2"><animate attributeName="height" values="24;10;24" dur=".6s" repeatCount="indefinite"/><animate attributeName="y" values="175;182;175" dur=".6s" repeatCount="indefinite"/></rect>
+ <rect x="280" y="179" width="5" height="16" rx="2"><animate attributeName="height" values="9;30;9" dur=".85s" repeatCount="indefinite"/><animate attributeName="y" values="183;172;183" dur=".85s" repeatCount="indefinite"/></rect>
+ <rect x="295" y="179" width="5" height="16" rx="2"><animate attributeName="height" values="28;12;28" dur=".75s" repeatCount="indefinite"/><animate attributeName="y" values="173;181;173" dur=".75s" repeatCount="indefinite"/></rect>
+ <rect x="310" y="179" width="5" height="16" rx="2"><animate attributeName="height" values="12;25;12" dur=".9s" repeatCount="indefinite"/><animate attributeName="y" values="181;174;181" dur=".9s" repeatCount="indefinite"/></rect>
+ <rect x="325" y="179" width="5" height="16" rx="2"><animate attributeName="height" values="22;8;22" dur=".65s" repeatCount="indefinite"/><animate attributeName="y" values="176;183;176" dur=".65s" repeatCount="indefinite"/></rect>
+ <rect x="340" y="179" width="5" height="16" rx="2"><animate attributeName="height" values="10;29;10" dur=".82s" repeatCount="indefinite"/><animate attributeName="y" values="182;173;182" dur=".82s" repeatCount="indefinite"/></rect>
+ <rect x="355" y="179" width="5" height="16" rx="2"><animate attributeName="height" values="28;10;28" dur=".72s" repeatCount="indefinite"/><animate attributeName="y" values="173;182;173" dur=".72s" repeatCount="indefinite"/></rect>
+ <rect x="370" y="179" width="5" height="16" rx="2"><animate attributeName="height" values="13;27;13" dur=".92s" repeatCount="indefinite"/><animate attributeName="y" values="180;174;180" dur=".92s" repeatCount="indefinite"/></rect>
+ <rect x="385" y="179" width="5" height="16" rx="2"><animate attributeName="height" values="22;9;22" dur=".78s" repeatCount="indefinite"/><animate attributeName="y" values="176;183;176" dur=".78s" repeatCount="indefinite"/></rect>
+</g>
+<rect x="220" y="225" width="420" height="27" rx="6" fill="#142127" stroke="#2f454c"/>
+<text x="234" y="243" font-family="monospace" font-size="10" fill="#8fa2a6">browser / files / PC workflows</text>
+<rect x="620" y="232" width="7" height="13" rx="1" fill="#d8ff58"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
+</svg>

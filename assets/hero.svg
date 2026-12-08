@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-labelledby="title desc">
+<title id="title">Rishi Sahu — independent builder</title>
+<desc id="desc">A dark technical console with animated signal lines, a blinking prompt, and orbiting project modules.</desc>
+<rect width="1200" height="390" rx="22" fill="#0b1014"/>
+<path d="M0 58H1200M0 330H1200" stroke="#29353b" stroke-width="1"/>
+<g stroke="#1b272d" stroke-width="1" opacity=".72">
+ <path d="M40 0V390M100 0V390M160 0V390M220 0V390M280 0V390M340 0V390M400 0V390M460 0V390M520 0V390M580 0V390M640 0V390M700 0V390M760 0V390M820 0V390M880 0V390M940 0V390M1000 0V390M1060 0V390M1120 0V390M1180 0V390"/>
+ <path d="M0 100H1200M0 160H1200M0 220H1200M0 280H1200M0 340H1200"/>
+</g>
+<g font-family="Arial, Helvetica, sans-serif">
+ <circle cx="34" cy="30" r="5" fill="#d8ff58"><animate attributeName="opacity" values="1;.35;1" dur="2.2s" repeatCount="indefinite"/></circle>
+ <text x="52" y="35" font-size="13" fill="#c5d0d3" letter-spacing="2">RSH / DEVELOPER LOG</text>
+ <text x="1160" y="35" text-anchor="end" font-size="11" fill="#718187" letter-spacing="2">INDEPENDENT BUILDER · INDIA</text>
+ <text x="72" y="165" font-size="92" font-weight="800" fill="#edf2ed" letter-spacing="-4">RISHI</text>
+ <text x="72" y="245" font-size="92" font-weight="800" fill="#d8ff58" letter-spacing="-4">SAHU<tspan fill="#edf2ed">.</tspan></text>
+ <text x="78" y="283" font-size="17" fill="#b1bec1" letter-spacing="1">I BUILD USEFUL THINGS FOR THE WEB.</text>
+ <text x="78" y="350" font-family="monospace" font-size="14" fill="#6f858a">$ focus -- web apps / AI tools / automation</text>
+ <rect x="447" y="337" width="9" height="17" rx="1" fill="#d8ff58"><animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/></rect>
+</g>
+<!-- right-side systems panel -->
+<g>
+ <rect x="716" y="82" width="420" height="238" rx="13" fill="#111a20" stroke="#3a4b51"/>
+ <path d="M716 121H1136" stroke="#34464c"/>
+ <circle cx="741" cy="102" r="4" fill="#f07e68"/><circle cx="758" cy="102" r="4" fill="#e7bd64"/><circle cx="775" cy="102" r="4" fill="#d8ff58"/>
+ <text x="800" y="106" font-family="monospace" font-size="11" fill="#8ea1a4" letter-spacing="1">WORKSPACE / MODULES</text>
+ <text x="1107" y="106" text-anchor="end" font-family="monospace" font-size="10" fill="#d8ff58">● ONLINE</text>
+ <g font-family="monospace">
+   <rect x="744" y="144" width="360" height="43" rx="7" fill="#17242a" stroke="#2c4148"/>
+   <text x="762" y="170" font-size="12" fill="#71878d">01</text><text x="800" y="170" font-size="14" fill="#e1e9e4">WEB APPLICATIONS</text><text x="1078" y="170" text-anchor="end" font-size="11" fill="#d8ff58">BUILD</text>
+   <rect x="744" y="198" width="360" height="43" rx="7" fill="#17242a" stroke="#2c4148"/>
+   <text x="762" y="224" font-size="12" fill="#71878d">02</text><text x="800" y="224" font-size="14" fill="#e1e9e4">AI &amp; AUTOMATION</text><text x="1078" y="224" text-anchor="end" font-size="11" fill="#d8ff58">EXPLORE</text>
+   <rect x="744" y="252" width="360" height="43" rx="7" fill="#17242a" stroke="#2c4148"/>
+   <text x="762" y="278" font-size="12" fill="#71878d">03</text><text x="800" y="278" font-size="14" fill="#e1e9e4">TOOLS THAT HELP PEOPLE</text><text x="1078" y="278" text-anchor="end" font-size="11" fill="#d8ff58">SHIP</text>
+ </g>
+ <rect x="744" y="144" width="3" height="43" rx="1" fill="#d8ff58"><animate attributeName="y" values="144;198;252;144" dur="6s" repeatCount="indefinite"/></rect>
+ <circle cx="1080" cy="166" r="3" fill="#d8ff58"><animate attributeName="opacity" values="1;.15;1" dur="1.8s" repeatCount="indefinite"/></circle>
+ <circle cx="1080" cy="220" r="3" fill="#6dd6c5"><animate attributeName="opacity" values=".15;1;.15" dur="2.3s" repeatCount="indefinite"/></circle>
+ <circle cx="1080" cy="274" r="3" fill="#d8ff58"><animate attributeName="opacity" values="1;.15;1" dur="2.8s" repeatCount="indefinite"/></circle>
+</g>
+<!-- sweeping signal line -->
+<rect x="0" y="0" width="2" height="390" fill="#d8ff58" opacity=".42">
+ <animate attributeName="x" values="0;1200;0" dur="12s" repeatCount="indefinite"/>
+</rect>
+<path d="M690 340H1136" stroke="#34464c" stroke-dasharray="2 7"/>
+<text x="716" y="362" font-family="monospace" font-size="10" fill="#718187" letter-spacing="1">IDEA → INTERFACE → ITERATION</text>
+<text x="1136" y="362" text-anchor="end" font-family="monospace" font-size="10" fill="#d8ff58">01 / 04</text>
+</svg>
